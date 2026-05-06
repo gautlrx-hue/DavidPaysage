@@ -1,0 +1,1685 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>David Lagoguet Paysage — Paysagiste en Bretagne</title>
+  <meta name="description" content="Artisan paysagiste en Bretagne centrale. Tonte, haies, terrasses, massifs. 5 ans d'expérience, 4,4★ de satisfaction. Crédit d'impôt 50%. Devis gratuit sous 5h.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600;1,700&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg-dark:        #0D150A;
+      --bg-medium:      #111C0D;
+      --bg-accent:      #162010;
+      --bg-light:       #F0EAE0;
+      --vert-foret:     #2D5016;
+      --vert-tendre:    #5C8A2D;
+      --vert-clair:     #7AB53A;
+      --or-bois:        #8B6914;
+      --or-chaud:       #C49A20;
+      --creme:          #E8F0E0;
+      --beige:          #F0EAE0;
+      --texte-sombre:   #1C2A12;
+      --font-display:   'Playfair Display', Georgia, serif;
+      --font-body:      'DM Sans', system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { overflow-x: hidden; }
+
+    body {
+      background: var(--bg-dark);
+      color: var(--creme);
+      font-family: var(--font-body);
+      font-size: 1rem;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    img { display: block; max-width: 100%; }
+    a { text-decoration: none; color: inherit; }
+
+    /* ============================================================
+       NAV
+    ============================================================ */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 200;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.4rem 6vw;
+      background: linear-gradient(to bottom, rgba(13,21,10,0.97) 0%, rgba(13,21,10,0) 100%);
+      transition: background 0.4s;
+    }
+    nav.solid {
+      background: rgba(13,21,10,0.97);
+      border-bottom: 1px solid rgba(92,138,45,0.15);
+    }
+    .nav-logo {
+      font-family: var(--font-display);
+      font-weight: 700;
+      font-size: 1.05rem;
+      letter-spacing: 0.01em;
+      color: var(--creme);
+    }
+    .nav-logo span { color: var(--vert-tendre); font-style: italic; }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 2rem;
+    }
+    .nav-links a {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(232,240,224,0.6);
+      transition: color 0.3s;
+    }
+    .nav-links a:hover { color: var(--creme); }
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      background: transparent;
+      border: 1.5px solid var(--vert-tendre);
+      color: var(--vert-tendre);
+      padding: 0.6rem 1.4rem;
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      cursor: pointer;
+      transition: background 0.3s, color 0.3s;
+      border-radius: 1px;
+    }
+    .nav-cta:hover {
+      background: var(--vert-tendre);
+      color: #fff;
+    }
+
+    /* ============================================================
+       HERO
+    ============================================================ */
+    #hero {
+      position: relative;
+      height: 100vh;
+      min-height: 680px;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+    }
+
+    .hero-bg {
+      position: absolute;
+      inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1416879595882-3373a0480b5b?w=1920&q=85');
+      background-size: cover;
+      background-position: center 35%;
+    }
+
+    .hero-gradient {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(105deg, rgba(13,21,10,0.92) 0%, rgba(13,21,10,0.60) 55%, rgba(22,32,16,0.75) 100%),
+        linear-gradient(to top, rgba(13,21,10,0.7) 0%, transparent 40%);
+    }
+
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      padding: 0 10vw 0 7vw;
+      max-width: 860px;
+    }
+
+    .hero-eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 0.8rem;
+      margin-bottom: 1.6rem;
+    }
+    .hero-eyebrow-line {
+      width: 32px;
+      height: 1px;
+      background: var(--vert-tendre);
+    }
+    .hero-eyebrow-text {
+      font-size: 0.68rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--vert-tendre);
+    }
+
+    .hero-title {
+      font-family: var(--font-display);
+      font-size: clamp(3.2rem, 6.5vw, 6.5rem);
+      font-weight: 700;
+      line-height: 1.0;
+      color: var(--creme);
+      margin-bottom: 0.4rem;
+    }
+    .hero-title-italic {
+      font-family: var(--font-display);
+      font-size: clamp(3.2rem, 6.5vw, 6.5rem);
+      font-weight: 700;
+      font-style: italic;
+      line-height: 1.05;
+      color: var(--vert-tendre);
+      margin-bottom: 2.2rem;
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      font-weight: 300;
+      color: rgba(232,240,224,0.72);
+      max-width: 460px;
+      line-height: 1.75;
+      margin-bottom: 2.8rem;
+    }
+
+    .hero-btns {
+      display: flex;
+      align-items: center;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.6rem;
+      background: var(--vert-tendre);
+      color: #fff;
+      padding: 1rem 2.2rem;
+      font-size: 0.88rem;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border-radius: 1px;
+      transition: background 0.3s, transform 0.25s, box-shadow 0.3s;
+    }
+    .btn-primary:hover {
+      background: var(--vert-clair);
+      transform: translateY(-2px);
+      box-shadow: 0 12px 35px rgba(92,138,45,0.35);
+    }
+    .btn-ghost {
+      font-size: 0.88rem;
+      font-weight: 400;
+      color: rgba(232,240,224,0.65);
+      letter-spacing: 0.04em;
+      transition: color 0.3s;
+      display: flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+    .btn-ghost:hover { color: var(--creme); }
+
+    .hero-rating {
+      position: absolute;
+      bottom: 3.5rem;
+      right: 6vw;
+      z-index: 3;
+      text-align: right;
+    }
+    .hero-stars { color: var(--or-chaud); font-size: 1rem; letter-spacing: 0.12em; margin-bottom: 0.3rem; }
+    .hero-rating-text { font-size: 0.8rem; color: rgba(232,240,224,0.55); }
+    .hero-rating-text strong { color: var(--creme); font-weight: 600; }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 2rem;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 0.4rem;
+      opacity: 0.45;
+    }
+    .hero-scroll-bar {
+      width: 1px; height: 44px;
+      background: linear-gradient(to bottom, var(--vert-tendre), transparent);
+      animation: scroll-blink 2s ease-in-out infinite;
+    }
+    @keyframes scroll-blink {
+      0%, 100% { opacity: 0.3; }
+      50% { opacity: 1; }
+    }
+
+    /* ============================================================
+       MARQUEE
+    ============================================================ */
+    .marquee-bar {
+      background: var(--vert-foret);
+      overflow: hidden;
+      padding: 1.1rem 0;
+      border-top: 1px solid rgba(92,138,45,0.25);
+      border-bottom: 1px solid rgba(92,138,45,0.25);
+    }
+    .marquee-track {
+      display: flex;
+      white-space: nowrap;
+      animation: marquee-left 32s linear infinite;
+      will-change: transform;
+    }
+    .marquee-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 1.2rem;
+      padding: 0 1.5rem;
+      font-family: var(--font-display);
+      font-size: clamp(1.05rem, 2vw, 1.5rem);
+      font-style: italic;
+      color: rgba(232,240,224,0.65);
+    }
+    .marquee-sep {
+      width: 5px; height: 5px;
+      border-radius: 50%;
+      background: var(--vert-tendre);
+      flex-shrink: 0;
+    }
+    @keyframes marquee-left {
+      from { transform: translateX(0); }
+      to   { transform: translateX(-50%); }
+    }
+
+    /* ============================================================
+       SECTION HELPERS
+    ============================================================ */
+    .section-tag {
+      display: flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-size: 0.67rem;
+      font-weight: 600;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      color: var(--vert-tendre);
+      margin-bottom: 1.2rem;
+    }
+    .section-tag-line {
+      width: 24px; height: 1px;
+      background: var(--vert-tendre);
+    }
+    .section-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.2rem, 4vw, 3.8rem);
+      font-weight: 700;
+      line-height: 1.08;
+      margin-bottom: 1.2rem;
+    }
+    .section-title em {
+      font-style: italic;
+      color: var(--vert-tendre);
+    }
+    .section-sub {
+      font-size: 0.97rem;
+      font-weight: 300;
+      line-height: 1.75;
+      color: rgba(232,240,224,0.55);
+      max-width: 500px;
+    }
+
+    /* ============================================================
+       SERVICES
+    ============================================================ */
+    #services {
+      background: var(--bg-dark);
+      padding: 9rem 7vw;
+    }
+    .services-header {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 3rem;
+      align-items: end;
+      margin-bottom: 4rem;
+    }
+    .services-header-right {
+      text-align: right;
+      padding-bottom: 0.4rem;
+    }
+    .services-header-right p {
+      font-size: 0.82rem;
+      color: rgba(232,240,224,0.4);
+      line-height: 1.6;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      border: 1px solid rgba(92,138,45,0.12);
+    }
+    .service-card {
+      padding: 2.4rem 1.8rem;
+      border-right: 1px solid rgba(92,138,45,0.12);
+      border-bottom: 1px solid rgba(92,138,45,0.12);
+      position: relative;
+      overflow: hidden;
+      transition: background 0.35s;
+      cursor: default;
+    }
+    .service-card:hover { background: rgba(45,80,22,0.18); }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 2px;
+      background: linear-gradient(to right, var(--vert-tendre), transparent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform 0.4s ease;
+    }
+    .service-card:hover::after { transform: scaleX(1); }
+    .service-card:nth-child(4n) { border-right: none; }
+    .service-card:nth-child(n+5) { border-bottom: none; }
+    .service-icon {
+      font-size: 1.8rem;
+      margin-bottom: 1.1rem;
+      display: block;
+    }
+    .service-name {
+      font-family: var(--font-display);
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--creme);
+      margin-bottom: 0.6rem;
+      line-height: 1.3;
+    }
+    .service-desc {
+      font-size: 0.8rem;
+      font-weight: 300;
+      color: rgba(232,240,224,0.45);
+      line-height: 1.65;
+    }
+    .service-badge {
+      display: inline-block;
+      margin-top: 1.2rem;
+      font-size: 0.63rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--vert-tendre);
+      border: 1px solid rgba(92,138,45,0.3);
+      padding: 0.2rem 0.6rem;
+      border-radius: 1px;
+    }
+
+    /* ============================================================
+       FISCAL
+    ============================================================ */
+    #fiscal {
+      background: var(--bg-light);
+      padding: 8rem 7vw;
+      position: relative;
+      overflow: hidden;
+    }
+    .fiscal-ghost {
+      position: absolute;
+      top: 50%;
+      left: -4vw;
+      transform: translateY(-50%);
+      font-family: var(--font-display);
+      font-size: clamp(12rem, 28vw, 26rem);
+      font-weight: 800;
+      color: rgba(45,80,22,0.05);
+      white-space: nowrap;
+      pointer-events: none;
+      user-select: none;
+      line-height: 1;
+    }
+    .fiscal-inner {
+      position: relative;
+      display: grid;
+      grid-template-columns: 5fr 6fr;
+      gap: 6rem;
+      align-items: center;
+    }
+    .fiscal-big {
+      font-family: var(--font-display);
+      font-size: clamp(5rem, 11vw, 10rem);
+      font-weight: 800;
+      line-height: 1;
+      color: var(--vert-foret);
+      display: flex;
+      align-items: flex-start;
+    }
+    .fiscal-big sup {
+      font-size: 0.38em;
+      font-weight: 700;
+      color: var(--vert-tendre);
+      margin-top: 0.8em;
+    }
+    .fiscal-label-big {
+      font-family: var(--font-display);
+      font-size: clamp(1.3rem, 2.2vw, 1.9rem);
+      font-weight: 600;
+      color: var(--texte-sombre);
+      line-height: 1.25;
+      margin-bottom: 1.2rem;
+    }
+    .fiscal-text {
+      font-size: 0.97rem;
+      color: rgba(28,42,18,0.65);
+      line-height: 1.75;
+      margin-bottom: 1rem;
+    }
+    .fiscal-note {
+      font-size: 0.75rem;
+      color: rgba(28,42,18,0.4);
+      font-style: italic;
+      line-height: 1.6;
+      border-top: 1px solid rgba(45,80,22,0.15);
+      padding-top: 1rem;
+    }
+    #fiscal .section-tag { color: var(--vert-foret); }
+    #fiscal .section-tag-line { background: var(--vert-foret); }
+
+    /* ============================================================
+       STATS
+    ============================================================ */
+    #stats {
+      background: var(--bg-accent);
+      padding: 5rem 7vw;
+      border-top: 1px solid rgba(92,138,45,0.18);
+      border-bottom: 1px solid rgba(92,138,45,0.18);
+    }
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 0;
+      border: 1px solid rgba(92,138,45,0.15);
+    }
+    .stat-box {
+      padding: 2.8rem 2rem;
+      border-right: 1px solid rgba(92,138,45,0.15);
+      text-align: center;
+      transition: background 0.3s;
+    }
+    .stat-box:last-child { border-right: none; }
+    .stat-box:hover { background: rgba(92,138,45,0.06); }
+    .stat-num {
+      font-family: var(--font-display);
+      font-size: clamp(2.8rem, 5.5vw, 4.5rem);
+      font-weight: 700;
+      line-height: 1;
+      margin-bottom: 0.5rem;
+      display: flex;
+      justify-content: center;
+      align-items: baseline;
+      gap: 0.15em;
+    }
+    .stat-num.gold  { color: var(--or-chaud); }
+    .stat-num.green { color: var(--vert-tendre); }
+    .stat-num.white { color: var(--creme); }
+    .stat-unit {
+      font-size: 0.42em;
+      font-weight: 600;
+      opacity: 0.7;
+    }
+    .stat-label {
+      font-size: 0.72rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(232,240,224,0.4);
+    }
+
+    /* ============================================================
+       GALERIE
+    ============================================================ */
+    #realisations {
+      background: var(--bg-dark);
+      padding: 9rem 7vw;
+    }
+    .gallery-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      margin-bottom: 3rem;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+    .gallery-note {
+      font-size: 0.8rem;
+      color: rgba(232,240,224,0.35);
+      max-width: 260px;
+      text-align: right;
+      line-height: 1.65;
+    }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      grid-auto-rows: 280px;
+      gap: 6px;
+    }
+    .g-item {
+      overflow: hidden;
+      position: relative;
+      cursor: default;
+    }
+    /* Layout 4 photos : portrait gauche 2 rangées | 2 portraits droite | full-width bas */
+    .g-item:nth-child(1) { grid-column: 1 / 7;  grid-row: 1 / 3; }
+    .g-item:nth-child(2) { grid-column: 7 / 13; grid-row: 1 / 2; }
+    .g-item:nth-child(3) { grid-column: 7 / 13; grid-row: 2 / 3; }
+    .g-item:nth-child(4) { grid-column: 1 / 13; grid-row: 3 / 4; }
+    .g-item img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      filter: brightness(0.88) saturate(0.9);
+      transition: transform 0.7s cubic-bezier(.25,.46,.45,.94), filter 0.4s;
+    }
+    .g-item:hover img {
+      transform: scale(1.05);
+      filter: brightness(1) saturate(1.1);
+    }
+    /* Bordure verte au hover */
+    .g-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      border: 2px solid transparent;
+      transition: border-color 0.35s;
+      pointer-events: none;
+      z-index: 3;
+    }
+    .g-item:hover::after { border-color: rgba(92,138,45,0.55); }
+    /* Badge service — coin supérieur droit */
+    .g-badge {
+      position: absolute;
+      top: 1rem; right: 1rem;
+      z-index: 4;
+      background: rgba(13,21,10,0.75);
+      border: 1px solid rgba(92,138,45,0.45);
+      color: var(--vert-tendre);
+      font-size: 0.6rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      padding: 0.28rem 0.65rem;
+      backdrop-filter: blur(6px);
+    }
+    /* Caption toujours visible en bas */
+    .g-label {
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      z-index: 2;
+      background: linear-gradient(transparent 0%, rgba(13,21,10,0.7) 35%, rgba(13,21,10,0.95) 100%);
+      padding: 3rem 1.4rem 1.2rem;
+      transition: padding 0.35s;
+    }
+    .g-item:hover .g-label { padding-bottom: 1.6rem; }
+    .g-num {
+      font-size: 0.6rem;
+      font-weight: 700;
+      letter-spacing: 0.22em;
+      color: var(--vert-tendre);
+      margin-bottom: 0.35rem;
+    }
+    .g-title {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--creme);
+      line-height: 1.2;
+    }
+    .g-sub {
+      font-size: 0.72rem;
+      color: rgba(232,240,224,0.45);
+      margin-top: 0.35rem;
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.4s ease, opacity 0.4s;
+      opacity: 0;
+    }
+    .g-item:hover .g-sub { max-height: 2rem; opacity: 1; }
+
+    /* ============================================================
+       AVIS CAROUSEL
+    ============================================================ */
+    #avis {
+      background: var(--bg-medium);
+      padding: 9rem 0;
+    }
+    .avis-head { padding: 0 7vw; margin-bottom: 3.5rem; }
+
+    .carousel-wrap {
+      position: relative;
+      overflow: hidden;
+      mask-image: linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%);
+      -webkit-mask-image: linear-gradient(to right, transparent 0%, black 7%, black 93%, transparent 100%);
+    }
+    .carousel-track {
+      display: flex;
+      gap: 1.4rem;
+      width: max-content;
+      animation: scroll-left 48s linear infinite;
+      will-change: transform;
+      transform: translateZ(0);
+      padding: 0.5rem 0 1rem;
+    }
+    .carousel-wrap:hover .carousel-track { animation-play-state: paused; }
+    .avis-card {
+      min-width: 360px;
+      max-width: 360px;
+      flex-shrink: 0;
+      background: var(--bg-dark);
+      border: 1px solid rgba(92,138,45,0.18);
+      padding: 2.2rem 2rem;
+      position: relative;
+    }
+    .avis-quote {
+      position: absolute;
+      top: 0.6rem; left: 1.6rem;
+      font-family: var(--font-display);
+      font-size: 4.5rem;
+      line-height: 1;
+      color: rgba(92,138,45,0.1);
+      pointer-events: none;
+      user-select: none;
+    }
+    .avis-stars {
+      color: var(--or-chaud);
+      font-size: 0.85rem;
+      letter-spacing: 0.12em;
+      margin-bottom: 1.1rem;
+    }
+    .avis-text {
+      font-family: var(--font-display);
+      font-style: italic;
+      font-size: 0.97rem;
+      color: rgba(232,240,224,0.82);
+      line-height: 1.65;
+      margin-bottom: 1.6rem;
+    }
+    .avis-author {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(232,240,224,0.4);
+    }
+    .avis-author strong {
+      color: var(--vert-tendre);
+      font-weight: 600;
+    }
+    @keyframes scroll-left {
+      from { transform: translateX(0) translateZ(0); }
+      to   { transform: translateX(-50%) translateZ(0); }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .carousel-track { animation: none; }
+      .carousel-wrap  { overflow-x: auto; mask-image: none; -webkit-mask-image: none; }
+    }
+
+    /* ============================================================
+       ZONE
+    ============================================================ */
+    #zone {
+      background: var(--bg-light);
+      padding: 9rem 7vw;
+    }
+    .zone-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 7rem;
+      align-items: center;
+    }
+    #zone .section-tag  { color: var(--vert-foret); }
+    #zone .section-tag-line { background: var(--vert-foret); }
+    #zone .section-title { color: var(--texte-sombre); }
+    .zone-body {
+      font-size: 0.97rem;
+      color: rgba(28,42,18,0.62);
+      line-height: 1.75;
+      margin-bottom: 2.4rem;
+    }
+    .zone-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    .zone-tag {
+      background: rgba(45,80,22,0.1);
+      border: 1px solid rgba(45,80,22,0.22);
+      color: var(--vert-foret);
+      padding: 0.35rem 0.85rem;
+      font-size: 0.78rem;
+      font-weight: 500;
+      border-radius: 1px;
+    }
+    .zone-visual {
+      position: relative;
+    }
+    .zone-img-wrap {
+      aspect-ratio: 4 / 3;
+      overflow: hidden;
+      position: relative;
+    }
+    .zone-img-wrap img {
+      width: 100%; height: 100%;
+      object-fit: cover;
+      filter: saturate(0.7) brightness(0.6);
+    }
+    .zone-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(135deg, rgba(45,80,22,0.55), rgba(13,21,10,0.8));
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 0.6rem;
+      text-align: center;
+      padding: 2rem;
+    }
+    .zone-city {
+      font-family: var(--font-display);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--creme);
+    }
+    .zone-dept {
+      font-size: 0.75rem;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      color: rgba(232,240,224,0.55);
+    }
+    .zone-radius-pill {
+      margin-top: 0.8rem;
+      display: inline-block;
+      background: rgba(92,138,45,0.25);
+      border: 1px solid rgba(92,138,45,0.45);
+      color: var(--creme);
+      padding: 0.7rem 1.8rem;
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+    }
+    .zone-radius-sub {
+      font-family: var(--font-body);
+      font-size: 0.7rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(232,240,224,0.5);
+    }
+
+    /* ============================================================
+       CTA FINAL
+    ============================================================ */
+    #cta-final {
+      position: relative;
+      padding: 11rem 7vw;
+      text-align: center;
+      overflow: hidden;
+    }
+    .cta-bg-img {
+      position: absolute; inset: 0;
+      background-image: url('https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1920&q=85');
+      background-size: cover;
+      background-position: center;
+    }
+    .cta-bg-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to bottom, rgba(13,21,10,0.85), rgba(13,21,10,0.93));
+    }
+    .cta-inner {
+      position: relative;
+      z-index: 2;
+      max-width: 640px;
+      margin: 0 auto;
+    }
+    .cta-title {
+      font-family: var(--font-display);
+      font-size: clamp(2.4rem, 4.5vw, 4rem);
+      font-weight: 700;
+      line-height: 1.1;
+      color: var(--creme);
+      margin-bottom: 1.4rem;
+    }
+    .cta-title em {
+      font-style: italic;
+      color: var(--vert-tendre);
+    }
+    .cta-body {
+      font-size: 1rem;
+      font-weight: 300;
+      color: rgba(232,240,224,0.58);
+      line-height: 1.75;
+      margin-bottom: 3rem;
+    }
+    .cta-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      background: var(--vert-tendre);
+      color: #fff;
+      padding: 1.2rem 3rem;
+      font-size: 0.92rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 1px;
+      border: none;
+      cursor: pointer;
+      transition: background 0.3s, transform 0.25s, box-shadow 0.3s;
+      text-decoration: none;
+    }
+    .cta-btn:hover {
+      background: var(--vert-clair);
+      transform: translateY(-3px);
+      box-shadow: 0 16px 45px rgba(92,138,45,0.35);
+    }
+    .cta-meta {
+      margin-top: 1.8rem;
+      font-size: 0.78rem;
+      color: rgba(232,240,224,0.35);
+      letter-spacing: 0.06em;
+    }
+    .cta-trust {
+      display: flex;
+      justify-content: center;
+      gap: 2.5rem;
+      margin-top: 3rem;
+      flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      color: rgba(232,240,224,0.5);
+    }
+    .trust-icon { color: var(--vert-tendre); font-size: 0.9rem; }
+
+    /* ============================================================
+       FOOTER
+    ============================================================ */
+    footer {
+      background: #070D05;
+      border-top: 1px solid rgba(92,138,45,0.12);
+      padding: 3rem 7vw;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1.5rem;
+    }
+    .footer-brand {
+      font-family: var(--font-display);
+      font-size: 1rem;
+      color: rgba(232,240,224,0.45);
+    }
+    .footer-brand strong { color: var(--vert-tendre); font-style: italic; }
+    .footer-legal {
+      font-size: 0.72rem;
+      color: rgba(232,240,224,0.25);
+      text-align: right;
+      line-height: 1.7;
+    }
+    .footer-legal a { color: rgba(92,138,45,0.6); }
+    .footer-legal a:hover { color: var(--vert-tendre); }
+
+    /* ============================================================
+       FLOATING CTA
+    ============================================================ */
+    .float-cta {
+      position: fixed;
+      bottom: 2rem;
+      right: 2rem;
+      z-index: 300;
+      background: var(--vert-tendre);
+      color: #fff;
+      padding: 0.85rem 1.8rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      border-radius: 1px;
+      box-shadow: 0 8px 28px rgba(0,0,0,0.35);
+      cursor: pointer;
+      opacity: 0;
+      transform: translateY(12px);
+      transition: opacity 0.4s, transform 0.4s, background 0.3s;
+      pointer-events: none;
+    }
+    .float-cta.show {
+      opacity: 1;
+      transform: translateY(0);
+      pointer-events: auto;
+    }
+    .float-cta:hover { background: var(--vert-clair); }
+
+    /* ============================================================
+       AVANT / APRÈS
+    ============================================================ */
+    #avant-apres {
+      background: var(--bg-accent);
+      padding: 9rem 7vw;
+      border-top: 1px solid rgba(92,138,45,0.12);
+    }
+    .avap-intro {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: end;
+      margin-bottom: 3.5rem;
+    }
+    .avap-right {
+      text-align: right;
+    }
+    .avap-phone-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.7rem;
+      font-family: var(--font-display);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--creme);
+      letter-spacing: 0.02em;
+      transition: color 0.3s;
+    }
+    .avap-phone-link:hover { color: var(--vert-tendre); }
+    .avap-phone-sub {
+      margin-top: 0.4rem;
+      font-size: 0.75rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(232,240,224,0.35);
+    }
+    .avap-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.2rem;
+    }
+    .avap-card {
+      overflow: hidden;
+      background: var(--bg-dark);
+      border: 1px solid rgba(92,138,45,0.12);
+      transition: border-color 0.35s;
+    }
+    .avap-card:hover { border-color: rgba(92,138,45,0.45); }
+    .avap-card-img {
+      overflow: hidden;
+    }
+    .avap-card img {
+      width: 100%;
+      height: auto;
+      display: block;
+      transition: transform 0.65s cubic-bezier(.25,.46,.45,.94);
+    }
+    .avap-card:hover img { transform: scale(1.04); }
+    .avap-caption {
+      padding: 1rem 1.2rem;
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(232,240,224,0.4);
+      border-top: 1px solid rgba(92,138,45,0.12);
+    }
+    .avap-caption strong { color: var(--vert-tendre); font-weight: 600; }
+
+    /* ============================================================
+       RESPONSIVE
+    ============================================================ */
+    @media (max-width: 900px) {
+      .nav-links { display: none; }
+      .services-header { grid-template-columns: 1fr; }
+      .services-header-right { text-align: left; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .service-card:nth-child(4n) { border-right: 1px solid rgba(92,138,45,0.12); }
+      .service-card:nth-child(2n) { border-right: none; }
+      .fiscal-inner { grid-template-columns: 1fr; gap: 3rem; }
+      .stats-row { grid-template-columns: repeat(2, 1fr); }
+      .stat-box:nth-child(2) { border-right: none; }
+      .stat-box:nth-child(3) { border-right: 1px solid rgba(92,138,45,0.15); }
+      .gallery-grid { grid-template-columns: 1fr 1fr; grid-auto-rows: 220px; gap: 5px; }
+      .g-item { grid-column: span 1 !important; grid-row: span 1 !important; }
+      .g-title { font-size: 0.85rem; }
+      .g-sub { display: none; }
+      .zone-grid { grid-template-columns: 1fr; gap: 4rem; }
+      .gallery-note { text-align: left; max-width: none; }
+    }
+    @media (max-width: 540px) {
+      #services, #realisations, #avis, #avant-apres { padding: 6rem 5vw; }
+      #fiscal, #zone, #cta-final { padding: 6rem 5vw; }
+      .avap-intro { grid-template-columns: 1fr; gap: 2rem; }
+      .avap-right { text-align: left; }
+      .avap-grid { grid-template-columns: 1fr; gap: 1rem; }
+      .services-grid { grid-template-columns: 1fr; }
+      .service-card:nth-child(n) { border-right: none; }
+      .stats-row { grid-template-columns: 1fr 1fr; }
+      .cta-trust { flex-direction: column; align-items: center; gap: 1rem; }
+      footer { flex-direction: column; }
+      .footer-legal { text-align: left; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ==================== NAV ==================== -->
+<nav id="main-nav">
+  <div class="nav-logo">David <span>Paysage</span></div>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#avant-apres">Avant/Après</a>
+    <a href="#avis">Avis</a>
+    <a href="#zone">Zone</a>
+  </div>
+  <a href="#cta-final" class="nav-cta">Devis gratuit</a>
+</nav>
+
+<!-- ==================== FLOATING CTA ==================== -->
+<a href="#cta-final" class="float-cta" id="float-cta">Devis sous 5h →</a>
+
+<!-- ==================== HERO ==================== -->
+<section id="hero">
+  <div class="hero-bg" id="hero-bg"></div>
+  <div class="hero-gradient"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span class="hero-eyebrow-line"></span>
+      <span class="hero-eyebrow-text">Paysagiste · Bretagne Centrale · Bon Repos sur Blavet</span>
+    </div>
+    <h1 class="hero-title">Votre jardin breton,</h1>
+    <p class="hero-title-italic">entre de bonnes mains</p>
+    <p class="hero-desc">Artisan paysagiste diplômé, 5 ans d'expérience. Tonte, taille, terrasses, massifs — entretien régulier ou ponctuel, disponible dans un rayon de 50 km.</p>
+    <div class="hero-btns">
+      <a href="#cta-final" class="btn-primary">→ Demander un devis</a>
+      <a href="#services" class="btn-ghost">Voir les services ↓</a>
+    </div>
+  </div>
+
+  <div class="hero-rating">
+    <div class="hero-stars">★★★★★</div>
+    <div class="hero-rating-text"><strong>4,4/5</strong> · 21 avis clients vérifiés</div>
+  </div>
+
+  <div class="hero-scroll">
+    <div class="hero-scroll-bar"></div>
+  </div>
+</section>
+
+<!-- ==================== MARQUEE ==================== -->
+<div class="marquee-bar">
+  <div class="marquee-track">
+    <span class="marquee-item">Tonte &amp; Débroussaillage<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Taille de Haies<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Création de Terrasses<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Massifs &amp; Plantations<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Gazon Naturel &amp; Synthétique<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Élagage &amp; Murets<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Clôtures &amp; Bordures<span class="marquee-sep"></span></span>
+    <span class="marquee-item">50% Crédit d'Impôt<span class="marquee-sep"></span></span>
+    <!-- dupliqués pour boucle seamless -->
+    <span class="marquee-item">Tonte &amp; Débroussaillage<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Taille de Haies<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Création de Terrasses<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Massifs &amp; Plantations<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Gazon Naturel &amp; Synthétique<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Élagage &amp; Murets<span class="marquee-sep"></span></span>
+    <span class="marquee-item">Clôtures &amp; Bordures<span class="marquee-sep"></span></span>
+    <span class="marquee-item">50% Crédit d'Impôt<span class="marquee-sep"></span></span>
+  </div>
+</div>
+
+<!-- ==================== SERVICES ==================== -->
+<section id="services">
+  <div class="services-header">
+    <div>
+      <div class="section-tag"><span class="section-tag-line"></span>001 / Services</div>
+      <h2 class="section-title">Ce que je réalise<br><em>pour votre extérieur</em></h2>
+    </div>
+    <div class="services-header-right">
+      <p>De l'entretien courant à la création complète — chaque intervention est soignée, précise, réalisée avec le respect du travail bien fait.</p>
+    </div>
+  </div>
+
+  <div class="services-grid">
+    <div class="service-card">
+      <span class="service-icon">🌿</span>
+      <h3 class="service-name">Tonte &amp; Débroussaillage</h3>
+      <p class="service-desc">Entretien régulier ou ponctuel de votre pelouse. Finitions nettes, bordures impeccables.</p>
+      <span class="service-badge">Entretien</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">✂️</span>
+      <h3 class="service-name">Taille de Haies</h3>
+      <p class="service-desc">Taille adaptée à chaque espèce. Haies denses et bien formées, arbustes façonnés avec soin.</p>
+      <span class="service-badge">Entretien</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🌳</span>
+      <h3 class="service-name">Élagage d'Arbres</h3>
+      <p class="service-desc">Intervention sécurisée sur petits et moyens arbres. Sécurité, esthétique et santé préservées.</p>
+      <span class="service-badge">Entretien</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🌸</span>
+      <h3 class="service-name">Massifs &amp; Plantations</h3>
+      <p class="service-desc">Création de massifs floraux sur mesure, adaptés aux saisons et au sol breton.</p>
+      <span class="service-badge">Création</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🪨</span>
+      <h3 class="service-name">Terrasses &amp; Allées</h3>
+      <p class="service-desc">Pose de terrasses pavées, dalles, allées en gravillon. Espaces de vie durables et esthétiques.</p>
+      <span class="service-badge">Création</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🟩</span>
+      <h3 class="service-name">Gazon &amp; Engazonnement</h3>
+      <p class="service-desc">Pose de gazon naturel ou synthétique. Préparation du sol, semis, résultat garanti.</p>
+      <span class="service-badge">Création</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🚧</span>
+      <h3 class="service-name">Clôtures &amp; Bordures</h3>
+      <p class="service-desc">Pose de grillages, bordures chaînettes, murets. Jardin délimité et protégé avec soin.</p>
+      <span class="service-badge">Aménagement</span>
+    </div>
+    <div class="service-card">
+      <span class="service-icon">🧹</span>
+      <h3 class="service-name">Nettoyage Extérieur</h3>
+      <p class="service-desc">Déblaiement, nettoyage haute pression, remise en état de vos espaces extérieurs.</p>
+      <span class="service-badge">Entretien</span>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FISCAL ==================== -->
+<section id="fiscal">
+  <div class="fiscal-ghost">50%</div>
+  <div class="fiscal-inner">
+    <div>
+      <div class="fiscal-big">50<sup>%</sup></div>
+    </div>
+    <div>
+      <div class="section-tag"><span class="section-tag-line"></span>002 / Avantage Fiscal</div>
+      <h2 class="fiscal-label-big">Crédit d'impôt sur<br>vos travaux d'entretien</h2>
+      <p class="fiscal-text">En tant que prestataire agréé <strong>Service à la Personne</strong>, vos travaux d'entretien de jardin ouvrent droit à un crédit d'impôt de <strong>50%</strong> sur le montant des prestations. La moitié du coût est directement remboursée par l'État.</p>
+      <p class="fiscal-text">Tonte, taille de haies, débroussaillage, entretien régulier — ces interventions sont toutes éligibles.</p>
+      <p class="fiscal-note">* Applicable pour les particuliers à leur résidence principale ou secondaire. Se renseigner auprès de votre centre des impôts pour les conditions détaillées d'éligibilité.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== STATS ==================== -->
+<section id="stats">
+  <div class="stats-row">
+    <div class="stat-box">
+      <div class="stat-num gold">
+        <span class="counter-val" data-to="5" data-suffix=" ans">0</span>
+      </div>
+      <div class="stat-label">d'expérience terrain</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num green">
+        <span class="counter-val" data-to="4.4" data-decimal="true" data-suffix="/5">0</span>
+      </div>
+      <div class="stat-label">note moyenne clients</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num white">
+        <span class="counter-val" data-to="21" data-suffix=" avis">0</span>
+      </div>
+      <div class="stat-label">évaluations vérifiées</div>
+    </div>
+    <div class="stat-box">
+      <div class="stat-num gold">
+        <span class="counter-val" data-to="50" data-suffix="%">0</span>
+      </div>
+      <div class="stat-label">crédit d'impôt</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== AVANT / APRÈS ==================== -->
+<section id="avant-apres">
+  <div class="avap-intro">
+    <div>
+      <div class="section-tag"><span class="section-tag-line"></span>Chantiers Réels</div>
+      <h2 class="section-title">Nos travaux,<br><em>avant &amp; après</em></h2>
+      <p class="section-sub">Photos réelles de chantiers réalisés en Bretagne centrale — taille, élagage, aménagement sur mesure.</p>
+    </div>
+    <div class="avap-right">
+      <a href="tel:0685036472" class="avap-phone-link">📞 06 85 03 64 72</a>
+      <p class="avap-phone-sub">Contactez David directement</p>
+    </div>
+  </div>
+  <div class="avap-grid">
+    <div class="avap-card">
+      <div class="avap-card-img">
+        <img src="photos/chantier-1.jpg" alt="Élagage palmier et création de massif rocailleux — Avant Après" loading="lazy">
+      </div>
+      <div class="avap-caption"><span>🌴</span> <strong>Élagage &amp; massif</strong> — Palmier remis en forme</div>
+    </div>
+    <div class="avap-card">
+      <div class="avap-card-img">
+        <img src="photos/chantier-2.jpg" alt="Taille de haie haute — Avant Après" loading="lazy">
+      </div>
+      <div class="avap-caption"><span>✂️</span> <strong>Taille de haie</strong> — Haie remise à niveau</div>
+    </div>
+    <div class="avap-card">
+      <div class="avap-card-img">
+        <img src="photos/chantier-3.jpg" alt="Taille et mise en forme d'arbuste — Avant Après" loading="lazy">
+      </div>
+      <div class="avap-caption"><span>🌿</span> <strong>Mise en forme</strong> — Arbuste façonné</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== RÉALISATIONS ==================== -->
+<section id="realisations">
+  <div class="gallery-header">
+    <div>
+      <div class="section-tag"><span class="section-tag-line"></span>003 / Réalisations</div>
+      <h2 class="section-title">Des jardins qui<br><em>parlent d'eux-mêmes</em></h2>
+    </div>
+    <p class="gallery-note">Photos réelles de chantiers réalisés chez des clients en Bretagne centrale — terrasses, allées et aménagements extérieurs sur mesure.</p>
+  </div>
+  <div class="gallery-grid">
+    <div class="g-item">
+      <img src="photos/real-1.jpg" alt="Terrasse dalles grises, massifs en gravillon et plantations" loading="lazy">
+      <div class="g-badge">Création</div>
+      <div class="g-label">
+        <div class="g-num">01 / Réalisation</div>
+        <div class="g-title">Terrasse &amp; Massifs</div>
+        <div class="g-sub">Dalles grises · Gravillon · Plantations sur mesure</div>
+      </div>
+    </div>
+    <div class="g-item">
+      <img src="photos/real-2.jpg" alt="Allée en gravillon avec dalles granit et muret pierre" loading="lazy">
+      <div class="g-badge">Aménagement</div>
+      <div class="g-label">
+        <div class="g-num">02 / Réalisation</div>
+        <div class="g-title">Allée Gravillon &amp; Granit</div>
+        <div class="g-sub">Dalles granit · Muret pierre · Éclairage extérieur</div>
+      </div>
+    </div>
+    <div class="g-item">
+      <img src="photos/real-3.jpg" alt="Grande terrasse carrelage beige maison en pierre bretonne" loading="lazy">
+      <div class="g-badge">Création</div>
+      <div class="g-label">
+        <div class="g-num">03 / Réalisation</div>
+        <div class="g-title">Grande Terrasse Carrelage</div>
+        <div class="g-sub">Carrelage beige · Maison en pierre · Finitions soignées</div>
+      </div>
+    </div>
+    <div class="g-item">
+      <img src="photos/real-4.jpg" alt="Tonte de grande pelouse en Bretagne — terrain entretenu" loading="lazy">
+      <div class="g-badge">Entretien</div>
+      <div class="g-label">
+        <div class="g-num">04 / Réalisation</div>
+        <div class="g-title">Tonte Grand Terrain</div>
+        <div class="g-sub">Pelouse rasée net · Finitions bordures · Terrain rural breton</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== AVIS ==================== -->
+<section id="avis">
+  <div class="avis-head">
+    <div class="section-tag"><span class="section-tag-line"></span>004 / Témoignages</div>
+    <h2 class="section-title">Ce que disent<br><em>mes clients</em></h2>
+  </div>
+  <div class="carousel-wrap">
+    <div class="carousel-track">
+      <!-- 10 cartes originales -->
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Parfait, David est très professionnel et très sympathique, excellent travail, je le recontacterai pour d'autres travaux de jardin !"</p>
+        <p class="avis-author"><strong>Béatrice C.</strong> · Client AlloVoisins</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Très professionnel et sympathique. Travail soigné, résultat impeccable. Exactement ce que je cherchais."</p>
+        <p class="avis-author"><strong>Beatrice C.</strong> · Avril 2026</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Jeune homme sérieux et très réactif. Il a bien fait le travail demandé, je recommande sans hésitation."</p>
+        <p class="avis-author"><strong>Nelly L.</strong> · Octobre 2025</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Vraiment très bien je recommande ce jeune homme qui fait du très bon travail."</p>
+        <p class="avis-author"><strong>Client satisfait</strong> · AlloVoisins</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Un artisan passionné qui respecte votre jardin comme si c'était le sien. Résultat au-delà de mes espérances."</p>
+        <p class="avis-author"><strong>Client fidèle</strong> · Bretagne centrale</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Sérieux, ponctuel et à l'écoute — exactement ce qu'on cherche pour son jardin. Je le recommande sans hésiter."</p>
+        <p class="avis-author"><strong>Propriétaire</strong> · Côtes-d'Armor</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Intervention rapide, devis clair, travail propre. David a transformé notre jardin en quelques heures à peine."</p>
+        <p class="avis-author"><strong>Marie T.</strong> · Bon Repos sur Blavet</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Haies taillées parfaitement, pelouse impeccable. Un vrai professionnel du jardin à proximité de chez nous."</p>
+        <p class="avis-author"><strong>Jean-Luc B.</strong> · Morbihan</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Très satisfait de la tonte et du débroussaillage. Réponse en quelques heures, prix honnête et travail soigné."</p>
+        <p class="avis-author"><strong>Sophie M.</strong> · Bretagne</p>
+      </div>
+      <div class="avis-card">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★☆</div>
+        <p class="avis-text">"Bon travail sur la création des massifs. David a su proposer les bonnes plantes pour notre terrain breton."</p>
+        <p class="avis-author"><strong>Famille L.</strong> · Côtes-d'Armor</p>
+      </div>
+      <!-- 10 duplicats pour boucle seamless -->
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Parfait, David est très professionnel et très sympathique, excellent travail, je le recontacterai pour d'autres travaux de jardin !"</p>
+        <p class="avis-author"><strong>Béatrice C.</strong> · Client AlloVoisins</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Très professionnel et sympathique. Travail soigné, résultat impeccable. Exactement ce que je cherchais."</p>
+        <p class="avis-author"><strong>Beatrice C.</strong> · Avril 2026</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Jeune homme sérieux et très réactif. Il a bien fait le travail demandé, je recommande sans hésitation."</p>
+        <p class="avis-author"><strong>Nelly L.</strong> · Octobre 2025</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Vraiment très bien je recommande ce jeune homme qui fait du très bon travail."</p>
+        <p class="avis-author"><strong>Client satisfait</strong> · AlloVoisins</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Un artisan passionné qui respecte votre jardin comme si c'était le sien. Résultat au-delà de mes espérances."</p>
+        <p class="avis-author"><strong>Client fidèle</strong> · Bretagne centrale</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Sérieux, ponctuel et à l'écoute — exactement ce qu'on cherche pour son jardin. Je le recommande sans hésiter."</p>
+        <p class="avis-author"><strong>Propriétaire</strong> · Côtes-d'Armor</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Intervention rapide, devis clair, travail propre. David a transformé notre jardin en quelques heures à peine."</p>
+        <p class="avis-author"><strong>Marie T.</strong> · Bon Repos sur Blavet</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Haies taillées parfaitement, pelouse impeccable. Un vrai professionnel du jardin à proximité de chez nous."</p>
+        <p class="avis-author"><strong>Jean-Luc B.</strong> · Morbihan</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★★</div>
+        <p class="avis-text">"Très satisfait de la tonte et du débroussaillage. Réponse en quelques heures, prix honnête et travail soigné."</p>
+        <p class="avis-author"><strong>Sophie M.</strong> · Bretagne</p>
+      </div>
+      <div class="avis-card" aria-hidden="true">
+        <div class="avis-quote">"</div>
+        <div class="avis-stars">★★★★☆</div>
+        <p class="avis-text">"Bon travail sur la création des massifs. David a su proposer les bonnes plantes pour notre terrain breton."</p>
+        <p class="avis-author"><strong>Famille L.</strong> · Côtes-d'Armor</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== ZONE ==================== -->
+<section id="zone">
+  <div class="zone-grid">
+    <div>
+      <div class="section-tag"><span class="section-tag-line"></span>005 / Zone d'Intervention</div>
+      <h2 class="section-title">Bretagne<br><em>centrale</em></h2>
+      <p class="zone-body">Basé à Bon Repos sur Blavet (22570), j'interviens dans un rayon de <strong>50 km</strong> pour tous vos projets de jardinage et d'aménagement extérieur.</p>
+      <div class="zone-tags">
+        <span class="zone-tag">Bon Repos sur Blavet</span>
+        <span class="zone-tag">Rostrenen</span>
+        <span class="zone-tag">Pontivy</span>
+        <span class="zone-tag">Loudéac</span>
+        <span class="zone-tag">Gouarec</span>
+        <span class="zone-tag">Mûr-de-Bretagne</span>
+        <span class="zone-tag">Guémené-sur-Scorff</span>
+        <span class="zone-tag">Corlay</span>
+        <span class="zone-tag">Glomel</span>
+        <span class="zone-tag">Et alentours</span>
+      </div>
+    </div>
+    <div class="zone-visual">
+      <div class="zone-img-wrap">
+        <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b?w=900&q=82" alt="Paysage breton" loading="lazy">
+        <div class="zone-overlay">
+          <div class="zone-city">Bon Repos sur Blavet</div>
+          <div class="zone-dept">Côtes-d'Armor · Bretagne</div>
+          <div class="zone-radius-pill">50 km</div>
+          <div class="zone-radius-sub">de rayon d'intervention</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== CTA FINAL ==================== -->
+<section id="cta-final" data-persist="true">
+  <div class="cta-bg-img"></div>
+  <div class="cta-bg-overlay"></div>
+  <div class="cta-inner">
+    <div class="section-tag" style="justify-content: center; color: var(--vert-tendre);">
+      <span class="section-tag-line"></span>006 / Contact<span class="section-tag-line"></span>
+    </div>
+    <h2 class="cta-title">Votre devis, <em>gratuit</em><br>sous 5 heures</h2>
+    <p class="cta-body">Un projet d'entretien ou d'aménagement ? Décrivez-le moi sur AlloVoisins ou contactez-moi directement. Je me déplace pour estimer vos travaux, sans engagement.</p>
+    <a href="https://www.allovoisins.com/p/davidlagoguetpaysage" target="_blank" rel="noopener" class="cta-btn">
+      → Demander un devis
+    </a>
+    <p class="cta-meta">📞 <a href="tel:0685036472" style="color:inherit">06 85 03 64 72</a> · Réponse 5h · 7j/7 · CAP Travaux Paysagers · Garantie décennale</p>
+    <div class="cta-trust">
+      <div class="trust-item"><span class="trust-icon">📍</span> Bon Repos sur Blavet (22570)</div>
+      <div class="trust-item"><span class="trust-icon">⭐</span> 4,4/5 · 21 avis clients</div>
+      <div class="trust-item"><span class="trust-icon">💰</span> 50% crédit d'impôt</div>
+    </div>
+  </div>
+</section>
+
+<!-- ==================== FOOTER ==================== -->
+<footer>
+  <div class="footer-brand">David <strong>Lagoguet Paysage</strong></div>
+  <div class="footer-legal">
+    <div><a href="tel:0685036472" style="color:rgba(92,138,45,0.8)">06 85 03 64 72</a> · Bon Repos sur Blavet (22570)</div>
+    <div>SIRET 98810892400016 · Auto-entrepreneur</div>
+    <div>CAP Travaux Paysagers · Garantie décennale</div>
+    <div style="margin-top: 0.4rem;">
+      <a href="https://www.allovoisins.com/p/davidlagoguetpaysage" target="_blank">Profil AlloVoisins</a>
+      &nbsp;·&nbsp;
+      <a href="https://www.google.com/maps/place/DAVID+LAGOGUET+PAYSAGE/" target="_blank">Google Maps</a>
+    </div>
+  </div>
+</footer>
+
+<!-- ==================== LIBS ==================== -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1/dist/lenis.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+<script>
+  /* ── Lenis smooth scroll ───────────────────── */
+  const lenis = new Lenis({ lerp: 0.08, smoothWheel: true });
+  lenis.on('scroll', ScrollTrigger.update);
+  gsap.ticker.add((time) => lenis.raf(time * 1000));
+  gsap.ticker.lagSmoothing(0);
+  gsap.registerPlugin(ScrollTrigger);
+
+  /* ── Nav background on scroll ─────────────── */
+  ScrollTrigger.create({
+    start: 'top -80px',
+    onUpdate: (self) => {
+      document.getElementById('main-nav').classList.toggle('solid', self.scroll() > 80);
+    }
+  });
+
+  /* ── Floating CTA ──────────────────────────── */
+  ScrollTrigger.create({
+    trigger: '#services',
+    start: 'top 60%',
+    onEnter: () => document.getElementById('float-cta').classList.add('show'),
+    onLeaveBack: () => document.getElementById('float-cta').classList.remove('show')
+  });
+
+  /* ── Hero parallax ─────────────────────────── */
+  gsap.to('#hero-bg', {
+    yPercent: 22,
+    ease: 'none',
+    scrollTrigger: { trigger: '#hero', start: 'top top', end: 'bottom top', scrub: true }
+  });
+
+  /* ── Hero entrance ─────────────────────────── */
+  gsap.set('.hero-eyebrow', { opacity: 0, y: 18 });
+  gsap.set('.hero-title',   { opacity: 0, y: 45 });
+  gsap.set('.hero-title-italic', { opacity: 0, y: 45 });
+  gsap.set('.hero-desc',    { opacity: 0, y: 30 });
+  gsap.set('.hero-btns',    { opacity: 0, y: 25 });
+  gsap.set('.hero-rating',  { opacity: 0, x: 20 });
+
+  const heroTl = gsap.timeline({ delay: 0.25 });
+  heroTl
+    .to('.hero-eyebrow',      { opacity: 1, y: 0, duration: 0.75, ease: 'power3.out' })
+    .to('.hero-title',        { opacity: 1, y: 0, duration: 0.95, ease: 'power3.out' }, '-=0.45')
+    .to('.hero-title-italic', { opacity: 1, y: 0, duration: 0.95, ease: 'power3.out' }, '-=0.75')
+    .to('.hero-desc',         { opacity: 1, y: 0, duration: 0.85, ease: 'power3.out' }, '-=0.6')
+    .to('.hero-btns',         { opacity: 1, y: 0, duration: 0.8,  ease: 'power3.out' }, '-=0.55')
+    .to('.hero-rating',       { opacity: 1, x: 0, duration: 0.8,  ease: 'power3.out' }, '-=0.5');
+
+  /* ── Helpers : animate when entering viewport ─ */
+  function animOn(selector, vars, trigger, start) {
+    gsap.utils.toArray(selector).forEach((el, i) => {
+      gsap.set(el, { opacity: 0, ...(vars.from || {}) });
+      gsap.to(el, {
+        opacity: 1,
+        x: 0, y: 0, scale: 1, rotation: 0,
+        duration: vars.dur  || 0.9,
+        ease:     vars.ease || 'power3.out',
+        delay:    (vars.stagger || 0) * i,
+        scrollTrigger: {
+          trigger: trigger || el,
+          start:   start   || 'top 83%',
+          toggleActions: 'play none none none'
+        }
+      });
+    });
+  }
+
+  /* ── Services ──────────────────────────────── */
+  animOn('.services-header > div:first-child .section-tag', { from: { x: -50 }, dur: 0.8 }, '.services-header');
+  animOn('.services-header > div:first-child .section-title', { from: { x: -50 }, dur: 0.9 }, '.services-header');
+  animOn('.services-header-right', { from: { x: 50 }, dur: 0.9 }, '.services-header');
+  animOn('.service-card', { from: { y: 55 }, dur: 0.75, stagger: 0.07 }, '.services-grid');
+
+  /* ── Fiscal ────────────────────────────────── */
+  gsap.set('.fiscal-big', { opacity: 0, scale: 0.82 });
+  gsap.to('.fiscal-big', {
+    opacity: 1, scale: 1, duration: 1.1, ease: 'power2.out',
+    scrollTrigger: { trigger: '#fiscal', start: 'top 78%', toggleActions: 'play none none none' }
+  });
+  animOn('#fiscal .fiscal-label-big, #fiscal .fiscal-text, #fiscal .fiscal-note', { from: { x: 60 }, dur: 0.9, stagger: 0.12 }, '#fiscal');
+  animOn('#fiscal .section-tag', { from: { x: 50 }, dur: 0.75 }, '#fiscal');
+
+  /* ── Stats + compteurs ─────────────────────── */
+  gsap.set('.stat-box', { opacity: 0, y: 40 });
+  let statsTriggered = false;
+  ScrollTrigger.create({
+    trigger: '#stats',
+    start: 'top 80%',
+    onEnter: () => {
+      if (statsTriggered) return;
+      statsTriggered = true;
+      gsap.to('.stat-box', { opacity: 1, y: 0, duration: 0.75, ease: 'power3.out', stagger: 0.1 });
+      document.querySelectorAll('.counter-val').forEach((el) => {
+        const target  = parseFloat(el.dataset.to);
+        const decimal = el.dataset.decimal === 'true';
+        const suffix  = el.dataset.suffix || '';
+        const obj     = { val: 0 };
+        gsap.to(obj, {
+          val: target, duration: 1.8, ease: 'power2.out', delay: 0.3,
+          onUpdate() {
+            el.textContent = decimal
+              ? obj.val.toFixed(1) + suffix
+              : Math.round(obj.val) + suffix;
+          }
+        });
+      });
+    }
+  });
+
+  /* ── Réalisations ──────────────────────────── */
+  animOn('#realisations .section-tag', { from: { x: -50 }, dur: 0.8 }, '#realisations');
+  animOn('#realisations .section-title', { from: { x: -50 }, dur: 0.95 }, '#realisations');
+  animOn('#realisations .gallery-note', { from: { x: 40 }, dur: 0.85 }, '#realisations');
+  gsap.set('.g-item:nth-child(1)', { opacity: 0, scale: 0.88 });
+  gsap.to('.g-item:nth-child(1)', {
+    opacity: 1, scale: 1, duration: 1.2, ease: 'power2.out',
+    scrollTrigger: { trigger: '.gallery-grid', start: 'top 82%', toggleActions: 'play none none none' }
+  });
+  animOn('.g-item:not(:nth-child(1))', { from: { y: 55 }, dur: 0.85, stagger: 0.12 }, '.gallery-grid', 'top 80%');
+
+  /* ── Avant / Après ─────────────────────────── */
+  animOn('#avant-apres .section-tag, #avant-apres .section-title, #avant-apres .section-sub',
+    { from: { x: -55 }, dur: 0.9, stagger: 0.1 }, '#avant-apres');
+  animOn('.avap-phone-link, .avap-phone-sub', { from: { x: 50 }, dur: 0.85, stagger: 0.1 }, '#avant-apres');
+  animOn('.avap-card', { from: { y: 55 }, dur: 0.8, stagger: 0.12 }, '.avap-grid', 'top 82%');
+
+  /* ── Avis ──────────────────────────────────── */
+  animOn('#avis .section-tag, #avis .section-title', { from: { x: -50 }, dur: 0.9, stagger: 0.1 }, '#avis');
+
+  /* ── Zone ──────────────────────────────────── */
+  animOn('#zone .section-tag, #zone .section-title, #zone .zone-body', { from: { x: -60 }, dur: 0.9, stagger: 0.1 }, '#zone');
+  animOn('#zone .zone-tags',   { from: { y: 30 }, dur: 0.8 }, '#zone', 'top 75%');
+  gsap.set('.zone-visual', { opacity: 0, x: 60 });
+  gsap.to('.zone-visual', {
+    opacity: 1, x: 0, duration: 1, ease: 'power3.out',
+    scrollTrigger: { trigger: '#zone', start: 'top 78%', toggleActions: 'play none none none' }
+  });
+
+  /* ── CTA final ─────────────────────────────── */
+  animOn('#cta-final .section-tag, .cta-title, .cta-body, .cta-btn, .cta-meta, .cta-trust',
+    { from: { y: 40 }, dur: 0.85, stagger: 0.1 }, '#cta-final', 'top 78%');
+</script>
+</body>
+</html>

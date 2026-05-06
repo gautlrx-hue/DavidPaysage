@@ -1,0 +1,7 @@
+# Ignorer tout
+*
+# Sauf les fichiers du site David Lagoguet Paysage
+!index.html
+!photos/
+!photos/**
+!.gitignore
